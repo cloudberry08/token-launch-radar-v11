@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Token Launch Radar — which pre-token protocol is worth farming</title>
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header class="top"><div class="wrap">
+<div class="brand"><span class="dot"></span><div><h1>Token Launch Radar</h1><p>Which pre-token protocol is worth farming — and what to do about it</p></div></div>
+<div class="meta" id="meta"></div>
+</div></header>
+<div class="def wrap">Implied value = <b>if-it-launches value</b> × <b>token odds</b>. The if-it-launches value is one size curve fitted on all 95 traded protocols in the snapshot, plus a per-category residual that is a <b>trimmed mean</b> (comps more than ±1.5 log from the curve are dropped from the average) shrunk n/(n+6); the odds are the peers’ record by age, size, growth and category, with the category effect capped so no one category can move the top row. v11: the floor audit names every protocol at or above the $50M floor by disposition (319: 58 ranked, 187 live, 74 set aside, 0 missing); ranges are per-age (young &lt;1y vs old ≥1y); value and odds specs unchanged from v10. No launch is predicted, and “pre-token” means the snapshot <i>records</i> no token.</div>
+<main class="wrap">
+<section id="kpis" class="kpis"></section>
+<section class="panel" id="ledger"></section>
+<section class="panel toolbar" id="toolbar"></section>
+<div id="filterline" class="filterline"></div>
+<div class="layout" id="boardWrap"><div><table class="board" id="board"></table><div id="boardfoot" class="boardfoot"></div></div>
+<aside class="detail" id="detail"></aside></div>
+<section class="panel wide-detail" id="detailwide"></section>
+<section class="panel" id="coverage"></section>
+<section class="panel" id="evidence"></section>
+<section class="panel" id="evidence2"></section>
+<footer class="foot" id="foot"></footer>
+</main>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body></html>
